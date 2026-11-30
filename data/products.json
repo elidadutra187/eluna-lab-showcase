@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "continuar-whatsapp",
+    "name": "Continuar pelo WhatsApp",
+    "problem": "Conversas de venda começam sem contexto do produto ou carrinho.",
+    "solution": "Levar contexto da vitrine para o atendimento assistido.",
+    "features": [
+      "Contexto de produto e carrinho",
+      "Configuração pelo lojista",
+      "Integração à jornada de compra"
+    ],
+    "stack": "Node.js · Express · PostgreSQL · JavaScript",
+    "challenge": "Manter a experiência de compra coerente entre vitrine e conversa.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Publicado",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/continuar-whatsapp",
+    "image_url": "https://elunalab.com.br/assets/app-continuar-whatsapp.png",
+    "video_url": "https://www.youtube.com/watch?v=3rAoULTBjBg",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "catalogo-pdf",
+    "name": "Catálogo em PDF",
+    "problem": "Compartilhar um catálogo exige retrabalho fora da loja.",
+    "solution": "Transformar dados de produtos em materiais PDF compartilháveis.",
+    "features": [
+      "Composição de catálogo",
+      "Imagens e apresentação de produtos",
+      "Geração de PDF"
+    ],
+    "stack": "Node.js · React · PDFKit · Sharp · PostgreSQL",
+    "challenge": "Compor documentos legíveis com imagens e catálogos de tamanhos variados.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Em desenvolvimento",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/catalogo-pdf",
+    "image_url": "https://elunalab.com.br/assets/app-catalogo-pdf.png",
+    "video_url": "https://www.youtube.com/watch?v=UfyYCWCTO60",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "imagem-em-lote",
+    "name": "Imagem em Lote",
+    "problem": "Organizar imagens de muitos produtos individualmente é trabalhoso.",
+    "solution": "Revisar associações de imagens com identificadores de produto.",
+    "features": [
+      "Trabalho em lote",
+      "Associação por identificador",
+      "Revisão antes da operação"
+    ],
+    "stack": "Node.js · Express · JavaScript · PostgreSQL",
+    "challenge": "Tratar identidade, repetição de eventos e falhas parciais sem misturar lojas.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Publicado",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/imagem-em-lote",
+    "image_url": "https://elunalab.com.br/assets/app-imagem-em-lote.png",
+    "video_url": "https://www.youtube.com/watch?v=J5i4GKE66hE",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "botao-comprar",
+    "name": "Botão Comprar",
+    "problem": "A interação de compra precisa acompanhar a experiência da loja.",
+    "solution": "Configurar a apresentação e o comportamento do botão na vitrine.",
+    "features": [
+      "Personalização de interface",
+      "Configuração por loja",
+      "Integração de vitrine"
+    ],
+    "stack": "Node.js · Express · JavaScript · PostgreSQL",
+    "challenge": "Compatibilizar personalização com o isolamento e os limites da plataforma.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Publicado",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/botao-comprar",
+    "image_url": "https://elunalab.com.br/assets/app-botao-comprar.png",
+    "video_url": "https://www.youtube.com/watch?v=kxl5HfYtJ40",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "csv-importar-produtos",
+    "name": "CSV Importar Produtos",
+    "problem": "Preparar muitos produtos manualmente exige repetição e validação.",
+    "solution": "Organizar uma importação estruturada a partir de CSV.",
+    "features": [
+      "Leitura de CSV",
+      "Validação de registros",
+      "Fluxo de importação"
+    ],
+    "stack": "Node.js · Express · csv-parse · PostgreSQL",
+    "challenge": "Validar arquivos incompletos e preservar identidade estável entre registros.",
+    "status": {
+      "Nuvemshop": "Em homologação",
+      "Yampi": "Em desenvolvimento",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/csv-importar-produtos",
+    "image_url": "https://elunalab.com.br/assets/app-csv-importar-produtos-hd.jpg",
+    "video_url": "https://www.youtube.com/watch?v=TkjxUDk5558",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "sheets",
+    "name": "Sheets",
+    "problem": "Operações de catálogo frequentemente passam por planilhas.",
+    "solution": "Aproximar o trabalho em planilha da operação da loja.",
+    "features": [
+      "Fluxos com planilhas",
+      "Dados estruturados de produtos",
+      "Integração com o catálogo"
+    ],
+    "stack": "Node.js · Express · JavaScript · PostgreSQL",
+    "challenge": "Preservar identificadores e tipos de dados durante a troca com planilhas.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Publicado",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/sheets",
+    "image_url": "https://elunalab.com.br/assets/app-sheets.png",
+    "video_url": "https://www.youtube.com/watch?v=liQoLpnfM3I",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "peca-certa",
+    "name": "Peça Certa",
+    "problem": "Encontrar uma peça compatível exige navegar por critérios específicos.",
+    "solution": "Oferecer uma seleção orientada por compatibilidade na vitrine.",
+    "features": [
+      "Busca por critérios",
+      "Organização de compatibilidade",
+      "Integração à experiência de produto"
+    ],
+    "stack": "Node.js · NubeSDK · Express · PostgreSQL",
+    "challenge": "Representar compatibilidades sem inferir que nomes semelhantes são equivalentes.",
+    "status": {
+      "Nuvemshop": "Publicado",
+      "Yampi": "Em desenvolvimento",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/peca-certa",
+    "image_url": "https://elunalab.com.br/assets/app-peca-certa-hd.jpg",
+    "video_url": "https://www.youtube.com/watch?v=iu3rkoIs9rE",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "etiquetas-produtos",
+    "name": "Etiquetas",
+    "problem": "Informações visuais de produtos precisam de consistência no catálogo.",
+    "solution": "Configurar etiquetas e regras de exibição na vitrine.",
+    "features": [
+      "Etiquetas de produto",
+      "Configuração de exibição",
+      "Integração à vitrine"
+    ],
+    "stack": "Node.js · Express · JavaScript · PostgreSQL",
+    "challenge": "Exibir informações nos pontos suportados sem alterar dados do catálogo.",
+    "status": {
+      "Nuvemshop": "Em análise",
+      "Yampi": "Em desenvolvimento",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/etiquetas-produtos",
+    "image_url": "https://elunalab.com.br/assets/app-etiquetas-produtos-hd.jpg",
+    "video_url": null,
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "organiza-estampa",
+    "name": "Organiza Estampa",
+    "problem": "Produtos com uma mesma estampa precisam de navegação consistente.",
+    "solution": "Organizar relações de estampa e tipo de produto na experiência de compra.",
+    "features": [
+      "Relações entre produtos",
+      "Seleção na vitrine",
+      "Organização por identidade"
+    ],
+    "stack": "TypeScript · JavaScript · NubeSDK · PostgreSQL",
+    "challenge": "Representar relações exatas e tratar conflitos sem correspondência aproximada.",
+    "status": {
+      "Nuvemshop": "Em desenvolvimento",
+      "Yampi": "Não informado",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/organiza-estampa",
+    "image_url": "https://elunalab.com.br/assets/app-organiza-estampa-hd.jpg",
+    "video_url": "https://www.youtube.com/watch?v=-8sKr4Cef6I",
+    "checked_on": "2026-11-30"
+  },
+  {
+    "slug": "mega-menu",
+    "name": "Mega Menu",
+    "problem": "Catálogos grandes precisam de uma navegação mais clara.",
+    "solution": "Explorar hierarquias de categorias e navegação responsiva.",
+    "features": [
+      "Hierarquia de navegação",
+      "Categorias e descoberta",
+      "Interface responsiva"
+    ],
+    "stack": "Node.js · Express · JavaScript · NubeSDK",
+    "challenge": "Trabalhar com os limites de slots e isolamento do SDK da plataforma.",
+    "status": {
+      "Nuvemshop": "Em desenvolvimento",
+      "Yampi": "Em desenvolvimento",
+      "Shopify": "Em desenvolvimento"
+    },
+    "official_url": "https://elunalab.com.br/apps/mega-menu",
+    "image_url": "https://elunalab.com.br/assets/app-mega-menu.webp",
+    "video_url": null,
+    "checked_on": "2026-11-30"
+  }
+]
