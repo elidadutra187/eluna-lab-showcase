@@ -53,7 +53,7 @@ Use somente os dados fictícios fornecidos. O navegador processa os formulários
 localmente. Materiais visuais do portfólio fazem apenas carregamento de imagens
 públicas da ELUNA Lab; não há analytics, iframe ou autoplay de vídeos.
 
-`demos/contracts.mjs` também oferece contratos educacionais genéricos de tenant
+[tenant-contracts 0.1.0](packages/tenant-contracts/README.md) oferece contratos educacionais genéricos de tenant
 e evento, independentes do eluna-platform-kit privado. Eles não autorizam uma
 requisição HTTP: o contexto deve vir do servidor autenticado. Persistência de
 idempotência, autorização real, ordem de versões e revogação continuam sendo
