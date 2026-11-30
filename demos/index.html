@@ -1,12 +1,93 @@
 <!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Laboratório de demonstrações | ELUNA Lab</title><link rel="stylesheet" href="../styles.css"><body>
-<a class="skip" href="#main">Ir para conteúdo</a><header class="wrap nav"><a class="brand" href="../index.html">ELUNA<span> Lab</span></a><a href="../index.html#products">Voltar ao portfólio ↗</a></header>
-<main id="main" class="wrap"><section class="intro"><p class="eyebrow">EXEMPLOS INDEPENDENTES / DADOS FICTÍCIOS</p><h1>Um laboratório.<br><em>Nenhuma operação real.</em></h1><p>Exemplos escritos do zero para demonstrar decisões de engenharia. Os originais comerciais permanecem privados. Os formulários são processados nesta aba, sem envio a APIs ou armazenamento.</p></section>
-<section class="demo panel"><h2>01 / Associação de imagens por SKU</h2><p>Um plano de revisão para produtos com nomes iguais. Nenhuma imagem é enviada, baixada ou associada a uma loja real.</p><label for="products">Produtos CSV (sku,name)</label><textarea id="products" rows="4">sku,name
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="referrer" content="no-referrer" /><title>
+    Laboratório de demonstrações | ELUNA Lab</title
+  ><link rel="stylesheet" href="../styles.css" />
+  <body>
+    <a class="skip" href="#main">Ir para conteúdo</a>
+    <header class="wrap nav">
+      <a class="brand" href="../index.html">ELUNA<span> Lab</span></a
+      ><a href="../index.html#products">Voltar ao portfólio ↗</a>
+    </header>
+    <main id="main" class="wrap">
+      <section class="intro">
+        <p class="eyebrow">EXEMPLOS INDEPENDENTES / DADOS FICTÍCIOS</p>
+        <h1>Um laboratório.<br /><em>Nenhuma operação real.</em></h1>
+        <p>
+          Exemplos escritos do zero para demonstrar decisões de engenharia. Os
+          originais comerciais permanecem privados. Os formulários são
+          processados nesta aba, sem envio a APIs ou armazenamento.
+        </p>
+      </section>
+      <section class="demo panel">
+        <h2>01 / Associação de imagens por SKU</h2>
+        <p>
+          Um plano de revisão para produtos com nomes iguais. Nenhuma imagem é
+          enviada, baixada ou associada a uma loja real.
+        </p>
+        <label for="products">Produtos CSV (sku,name)</label
+        ><textarea id="products" rows="4">
+sku,name
 DEMO-001,Caderno Aurora
-DEMO-002,Caderno Aurora</textarea><label for="images">Nomes fictícios de arquivos (SKU_posição.extensão)</label><textarea id="images" rows="4">DEMO-001_1.jpg
+DEMO-002,Caderno Aurora</textarea
+        ><label for="images"
+          >Nomes fictícios de arquivos (SKU_posição.extensão)</label
+        ><textarea id="images" rows="4">
+DEMO-001_1.jpg
 DEMO-002_1.png
-SEM-CADASTRO_1.jpg</textarea><button id="image-run">Revisar associações</button><pre id="image-output" aria-live="polite"></pre></section>
-<section class="demo panel"><h2>02 / Plano genérico de campanhas</h2><p>Cliente fictício e orçamento de exemplo. Não cria anúncios nem conecta Composio, Meta ou qualquer conta externa.</p><label for="campaign">Plano JSON sem credenciais</label><textarea id="campaign" rows="8">{"client":"Loja Aurora fictícia","campaigns":[{"name":"Campanha de exemplo","objective":"traffic","daily_budget_brl":25.50}]}</textarea><button id="campaign-run">Validar plano local</button><pre id="campaign-output" aria-live="polite"></pre></section>
-<section class="demo panel"><h2>03 / Organização de tarefas fictícias</h2><p>Uma demonstração acessível e local de orçamento de tempo. Sem conta, dados de saúde, diagnóstico, contatos ou sincronização com o Supportly.</p><label for="minutes">Minutos disponíveis no exemplo</label><input id="minutes" type="number" min="0" max="60" step="1" value="8"><button id="task-run">Ver plano fictício</button><pre id="task-output" aria-live="polite"></pre></section>
-<section class="panel"><h2>Limites de implementação</h2><p>Estes exemplos não reproduzem OAuth, cobrança, regras comerciais, banco de dados ou código dos aplicativos. Não são conectores prontos para produção. <a href="https://github.com/elidadutra187/eluna-lab-showcase#readme">Leia o escopo e os testes.</a></p></section></main><footer class="wrap">ELUNA Lab · Demos locais e independentes · <a href="../index.html">Portfólio</a></footer><script type="module" src="demo-ui.mjs"></script></body></html>
+SEM-CADASTRO_1.jpg</textarea
+        ><button id="image-run">Revisar associações</button>
+        <pre id="image-output" aria-live="polite"></pre>
+      </section>
+      <section class="demo panel">
+        <h2>02 / Plano genérico de campanhas</h2>
+        <p>
+          Cliente fictício e orçamento de exemplo. Não cria anúncios nem conecta
+          Composio, Meta ou qualquer conta externa.
+        </p>
+        <label for="campaign">Plano JSON sem credenciais</label
+        ><textarea id="campaign" rows="8">
+{"client":"Loja Aurora fictícia","campaigns":[{"name":"Campanha de exemplo","objective":"traffic","daily_budget_brl":25.50}]}</textarea
+        ><button id="campaign-run">Validar plano local</button>
+        <pre id="campaign-output" aria-live="polite"></pre>
+      </section>
+      <section class="demo panel">
+        <h2>03 / Organização de tarefas fictícias</h2>
+        <p>
+          Uma demonstração acessível e local de orçamento de tempo. Sem conta,
+          dados de saúde, diagnóstico, contatos ou sincronização com o
+          Supportly.
+        </p>
+        <label for="minutes">Minutos disponíveis no exemplo</label
+        ><input
+          id="minutes"
+          type="number"
+          min="0"
+          max="60"
+          step="1"
+          value="8"
+        /><button id="task-run">Ver plano fictício</button>
+        <pre id="task-output" aria-live="polite"></pre>
+      </section>
+      <section class="panel">
+        <h2>Limites de implementação</h2>
+        <p>
+          Estes exemplos não reproduzem OAuth, cobrança, regras comerciais,
+          banco de dados ou código dos aplicativos. Não são conectores prontos
+          para produção.
+          <a href="https://github.com/elidadutra187/eluna-lab-showcase#readme"
+            >Leia o escopo e os testes.</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      ELUNA Lab · Demos locais e independentes ·
+      <a href="../index.html">Portfólio</a>
+    </footer>
+    <script type="module" src="demo-ui.mjs"></script>
+  </body>
+</html>
