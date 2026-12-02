@@ -212,12 +212,24 @@ textarea {
   background: var(--panel);
   overflow: hidden;
 }
-.product-media {
-  width: 100%;
-  height: 260px;
-  display: block;
-  object-fit: cover;
+/* Official app artwork is square; never crop or enlarge the small originals. */
+.product > a:first-child {
+  display: grid;
+  place-items: center;
+  min-height: 192px;
+  padding: 20px;
   background: #eef2fa;
+  border-bottom: 1px solid var(--line);
+}
+.product-media {
+  width: 152px;
+  height: 152px;
+  max-width: 100%;
+  display: block;
+  object-fit: scale-down;
+  object-position: center;
+  border-radius: 14px;
+  background: #fff;
 }
 .product-body {
   padding: 28px;
@@ -373,9 +385,13 @@ article[hidden] {
   .product-body {
     padding: 23px;
   }
+  .product > a:first-child {
+    min-height: 164px;
+    padding: 18px;
+  }
   .product-media {
-    height: auto;
-    aspect-ratio: 16/10;
+    width: 128px;
+    height: 128px;
   }
   .research {
     padding: 25px;
