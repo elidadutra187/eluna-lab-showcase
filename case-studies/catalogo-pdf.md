@@ -1,6 +1,6 @@
 # Catálogo em PDF
 
-[Página oficial](https://elunalab.com.br/apps/catalogo-pdf) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/catalogo-pdf) · Consulta em 30/11/2026; [listagem Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) verificada em 18/12/2026.
 
 ## Problema e solução
 Compartilhar um catálogo exige retrabalho fora da loja.
