@@ -49,3 +49,7 @@ faz parte desta demonstração pública.
 ![Material oficial do produto](https://elunalab.com.br/assets/app-continuar-whatsapp.png)
 
 A imagem vem da página pública oficial e é material de apresentação; não é uma captura nova de conta de lojista. [Vídeo demonstrativo oficial](https://www.youtube.com/watch?v=3rAoULTBjBg).
+
+[Galeria oficial do marketplace Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/continuar-pelo-whatsapp) (mídia pública arquivada em 18/12/2026, arte de divulgação):
+
+![Arte oficial Continuar pelo WhatsApp](../assets/marketplace-whatsapp.jpg)

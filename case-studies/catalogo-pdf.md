@@ -49,3 +49,7 @@ faz parte desta demonstração pública.
 ![Material oficial do produto](https://elunalab.com.br/assets/app-catalogo-pdf.png)
 
 A imagem vem da página pública oficial e é material de apresentação; não é uma captura nova de conta de lojista. [Vídeo demonstrativo oficial](https://www.youtube.com/watch?v=UfyYCWCTO60).
+
+[Galeria oficial do marketplace Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) (mídia pública arquivada em 18/12/2026, arte de divulgação):
+
+![Arte oficial Catálogo PDF](../assets/marketplace-catalogo-pdf.jpg)
