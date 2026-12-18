@@ -1,6 +1,6 @@
 # Etiquetas
 
-[Página oficial](https://elunalab.com.br/apps/etiquetas-produtos) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/etiquetas-produtos) · Consulta em 18/12/2026.
 
 ## Problema e solução
 Informações visuais de produtos precisam de consistência no catálogo.
@@ -19,7 +19,7 @@ topologia de produção não são publicadas neste showcase.
 Exibir informações nos pontos suportados sem alterar dados do catálogo.
 
 ## Plataformas e estado consultado
-- Nuvemshop: **Em análise**.
+- Nuvemshop: **Homologado; publicação pendente** (instalação pública ainda não disponível).
 - Yampi: **Em desenvolvimento**.
 - Shopify: **Em desenvolvimento**.
 
