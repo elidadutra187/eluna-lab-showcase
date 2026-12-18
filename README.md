@@ -15,15 +15,17 @@ Portfólio público independente de produtos e engenharia de Élida Dutra.
 | [CSV Importar Produtos](case-studies/csv-importar-produtos.md) | Em homologação | Em desenvolvimento | Em desenvolvimento |
 | [Sheets](case-studies/sheets.md) | Publicado | Publicado | Em desenvolvimento |
 | [Peça Certa](case-studies/peca-certa.md) | Publicado | Em desenvolvimento | Em desenvolvimento |
-| [Etiquetas](case-studies/etiquetas-produtos.md) | Em análise | Em desenvolvimento | Em desenvolvimento |
-| [Organiza Estampa](case-studies/organiza-estampa.md) | Em desenvolvimento | Não informado | Em desenvolvimento |
-| [Mega Menu](case-studies/mega-menu.md) | Em desenvolvimento | Em desenvolvimento | Em desenvolvimento |
+| [Etiquetas](case-studies/etiquetas-produtos.md) | Homologado; publicação pendente | Em desenvolvimento | Em desenvolvimento |
+| [Organiza Estampa](case-studies/organiza-estampa.md) | Homologado; publicação pendente | Não informado | Em desenvolvimento |
+| [Mega Menu](case-studies/mega-menu.md) | Homologado; publicação pendente | Em desenvolvimento | Em desenvolvimento |
 
-Fontes: páginas oficiais individuais da ELUNA Lab, consultadas em 30/11/2026,
-ligadas nos estudos de caso. São estados declarados na fonte oficial, não uma
-homologação independente dos marketplaces. A ausência de informação não foi
-substituída por uma publicação presumida. Não há números inventados de lojas,
-instalações, receita, avaliações ou resultados comerciais.
+Fontes: [catálogo público da ELUNA Lab](https://elunalab.com.br/), revisto em 18/12/2026, páginas oficiais individuais ligadas nos estudos de caso e duas listagens do marketplace confirmadas. Etiquetas, Organiza Estampa e Mega Menu aparecem como homologados na Nuvemshop, aguardando publicação; isso não significa que a instalação pública esteja disponível. A ausência de informação não foi substituída por publicação presumida.
+
+**Evidência pública de distribuição:** [Catálogo PDF na loja de aplicativos Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/elunalab-catalogo-pdf) e [Peça Certa na loja de aplicativos Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/peca-certa).
+
+**Indicadores divulgados pelo site oficial** (consulta em 18/12/2026): 10 aplicativos próprios, 429 instalações dos aplicativos publicados e média de avaliações de 5/5. São números reportados pela empresa na página pública; não são uma auditoria de assinantes ativos, lojas únicas, receita ou instalações atuais. Consulte a [fonte oficial](https://elunalab.com.br/) para mudanças.
+
+[Notas de engenharia: automação confiável](https://github.com/elidadutra187/elidadutra187/blob/main/engineering-notes.md).
 
 Os estudos apresentam problema, solução, funcionalidades, famílias tecnológicas,
 desafios, plataformas, estado e arquitetura conceitual. O nome Botão Comprar
