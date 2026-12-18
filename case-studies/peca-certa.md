@@ -1,6 +1,6 @@
 # Peça Certa
 
-[Página oficial](https://elunalab.com.br/apps/peca-certa) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/peca-certa) · Consulta em 30/11/2026; [listagem Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/peca-certa) verificada em 18/12/2026.
 
 ## Problema e solução
 Encontrar uma peça compatível exige navegar por critérios específicos.
@@ -16,7 +16,7 @@ Oferecer uma seleção orientada por compatibilidade na vitrine.
 Node.js · NubeSDK · Express · PostgreSQL. Famílias tecnológicas conferidas nos manifests; versões e
 topologia de produção não são publicadas neste showcase.
 
-Representar compatibilidades sem inferir que nomes semelhantes são equivalentes.
+Representar aplicações fornecidas pelo lojista sem inferir compatibilidade mecânica. A falta de cadastro não indica incompatibilidade; o app não consulta placa e não oferece base própria de aplicações.
 
 ## Plataformas e estado consultado
 - Nuvemshop: **Publicado**.
