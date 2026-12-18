@@ -1,6 +1,6 @@
 # Mega Menu
 
-[Página oficial](https://elunalab.com.br/apps/mega-menu) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/mega-menu) · Consulta em 18/12/2026.
 
 ## Problema e solução
 Catálogos grandes precisam de uma navegação mais clara.
@@ -16,10 +16,10 @@ Explorar hierarquias de categorias e navegação responsiva.
 Node.js · Express · JavaScript · NubeSDK. Famílias tecnológicas conferidas nos manifests; versões e
 topologia de produção não são publicadas neste showcase.
 
-Trabalhar com os limites de slots e isolamento do SDK da plataforma.
+Trabalhar com os limites de slots e isolamento do SDK da plataforma. A [issue pública #725 do NubeSDK](https://github.com/TiendaNube/nube-sdk/issues/725) documenta uma proposta de requisito para preservar uma única navegação primária e a restauração do menu nativo. A proposta continua aberta em 18/12/2026; não é código aceito.
 
 ## Plataformas e estado consultado
-- Nuvemshop: **Em desenvolvimento**.
+- Nuvemshop: **Homologado; publicação pendente** (instalação pública ainda não disponível).
 - Yampi: **Em desenvolvimento**.
 - Shopify: **Em desenvolvimento**.
 
