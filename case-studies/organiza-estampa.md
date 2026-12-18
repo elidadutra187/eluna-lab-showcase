@@ -1,6 +1,6 @@
 # Organiza Estampa
 
-[Página oficial](https://elunalab.com.br/apps/organiza-estampa) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/organiza-estampa) · Consulta em 18/12/2026.
 
 ## Problema e solução
 Produtos com uma mesma estampa precisam de navegação consistente.
@@ -19,7 +19,7 @@ topologia de produção não são publicadas neste showcase.
 Representar relações exatas e tratar conflitos sem correspondência aproximada.
 
 ## Plataformas e estado consultado
-- Nuvemshop: **Em desenvolvimento**.
+- Nuvemshop: **Homologado; publicação pendente** (instalação pública ainda não disponível).
 - Yampi: **Não informado**.
 - Shopify: **Em desenvolvimento**.
 
