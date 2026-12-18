@@ -1,16 +1,16 @@
 # Sheets
 
-[Página oficial](https://elunalab.com.br/apps/sheets) · Consulta em 30/11/2026.
+[Página oficial](https://elunalab.com.br/apps/sheets) · Consulta em 18/12/2026.
 
 ## Problema e solução
-Operações de catálogo frequentemente passam por planilhas.
+A consolidação manual de pedidos e itens vendidos em planilhas consome tempo e dificulta a análise operacional.
 
-Aproximar o trabalho em planilha da operação da loja.
+Reunir dados de vendas da loja no Google Sheets para acompanhamento e análise.
 
 ## Funcionalidades
-- Fluxos com planilhas
-- Dados estruturados de produtos
-- Integração com o catálogo
+- Consolidação de pedidos e itens vendidos
+- Dados de vendas organizados em planilha
+- Base para acompanhamento e análise da operação
 
 ## Stack e desafio
 Node.js · Express · JavaScript · PostgreSQL. Famílias tecnológicas conferidas nos manifests; versões e
