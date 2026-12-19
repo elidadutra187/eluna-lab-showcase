@@ -1,3 +1,5 @@
+![ELUNA Lab Showcase](profile-cover.svg)
+
 # ELUNA Lab Showcase
 
 Portfólio público independente de produtos e engenharia de Élida Dutra.
